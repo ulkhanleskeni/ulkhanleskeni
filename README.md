@@ -32,4 +32,4 @@ and finance.
 - Coursera course: in progress
 
 ## Contact
-- Email:uleskei@gmail.com
+- Email:uleskeni@gmail.com
